@@ -16,9 +16,11 @@ Encuentra contraseñas y claves olvidadas en tu PC con Windows y te ayuda a arre
 
 ## Con qué trabajo
 
-- **Backend:** PHP, Symfony, Laravel, Python
-- **Bases de datos:** PostgreSQL, MySQL, SQL Server
-- **Herramientas:** Docker, Git
+- **Lenguajes:** PHP, Java, Python, SQL, PL/pgSQL, JavaScript, C++, Bash, PowerShell
+- **Backend y web:** Symfony, Laravel, React, HTML, CSS
+- **Bases de datos:** PostgreSQL, Oracle, SQL Server, MySQL, MariaDB, MongoDB
+- **Datos y búsqueda:** Apache Airflow, Apache Solr
+- **Herramientas:** Docker, Git, GitHub Actions, Nginx, Linux, Jira, Scrum
 
 ## Contacto
 
