@@ -6,13 +6,13 @@
 
 ### [pgsalto](https://github.com/antooniozz/pgsalto)
 
-Descubre qué se va a romper antes de subir de versión de PostgreSQL, en la base de datos y en el código, y cómo arreglarlo.
+Subir de versión PostgreSQL puede romper cosas que no ves hasta que fallan. pgsalto mira la base de datos y el código, te dice cuáles son y cómo arreglarlas.
 
 `Python` `PostgreSQL` `PL/pgSQL` `Docker` `pytest` `GitHub Actions`
 
 ### [Chivato](https://github.com/antooniozz/Chivato)
 
-Encuentra contraseñas y claves olvidadas en tu PC con Windows y te ayuda a arreglarlo.
+Un programa de Windows que busca las contraseñas y claves que se te han quedado olvidadas en el PC y te ayuda a quitarlas de en medio.
 
 `Python` `Tkinter` `Windows` `PowerShell` `Git` `GitHub Actions`
 
