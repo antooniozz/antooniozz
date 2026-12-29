@@ -1,7 +1,8 @@
 # Hola, soy Antonio
 
-Desarrollador backend con 3 años de experiencia en **PHP (Symfony y Laravel)** y **PostgreSQL**.
-Me interesa sobre todo la administración de bases de datos.
+**Desarrollador backend y administrador de bases de datos.**
+
+3 años de experiencia con PHP (Symfony y Laravel) y PostgreSQL.
 
 ## Proyectos
 
